@@ -1,0 +1,17 @@
+dataset_id,indicator,indicator_cn,indicator_en,category,region_or_country,year,value,unit,source_pdf,printed_page,pdf_page,source_table,notes
+price_indices_2024,index_level,综合CPI,CPI,consumer_price_index,Morocco,2024,118.7,index,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3.
+price_indices_2024,yoy_change,综合CPI,CPI,consumer_price_index,Morocco,2024,0.9,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3 yoy.
+price_indices_2024,index_level,食品,Food,consumer_price_index,Morocco,2024,129.2,index,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3.
+price_indices_2024,yoy_change,食品,Food,consumer_price_index,Morocco,2024,0.6,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3 yoy.
+price_indices_2024,index_level,住房能源,Housing-fuels,consumer_price_index,Morocco,2024,107.4,index,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3.
+price_indices_2024,yoy_change,住房能源,Housing-fuels,consumer_price_index,Morocco,2024,2.6,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3 yoy.
+price_indices_2024,index_level,交通,Transport,consumer_price_index,Morocco,2024,119.6,index,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3.
+price_indices_2024,yoy_change,交通,Transport,consumer_price_index,Morocco,2024,-0.2,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3 yoy.
+price_indices_2024,index_level,教育,Education,consumer_price_index,Morocco,2024,120.0,index,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3.
+price_indices_2024,yoy_change,教育,Education,consumer_price_index,Morocco,2024,2.1,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3 yoy.
+price_indices_2024,index_level,餐饮酒店,Rest.-hotels,consumer_price_index,Morocco,2024,117.5,index,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3.
+price_indices_2024,yoy_change,餐饮酒店,Rest.-hotels,consumer_price_index,Morocco,2024,3.4,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Consumer prices index,Figure 3 yoy.
+price_indices_2024,index_level,制造业PPI,Manuf. PPI,producer_price_index,Morocco,2024,117.6,index,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Industrial producer price index,Figure 3.
+price_indices_2024,yoy_change,制造业PPI,Manuf. PPI,producer_price_index,Morocco,2024,-1.0,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Industrial producer price index,Figure 3 yoy.
+price_indices_2024,index_level,矿业PPI,Mining PPI,producer_price_index,Morocco,2024,100.3,index,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Industrial producer price index,Figure 3.
+price_indices_2024,yoy_change,矿业PPI,Mining PPI,producer_price_index,Morocco,2024,-0.1,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",44-48,46-50,Industrial producer price index,Figure 3 yoy.

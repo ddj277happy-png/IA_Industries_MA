@@ -1,0 +1,16 @@
+dataset_id,indicator,indicator_cn,indicator_en,category,region_or_country,year,value,unit,source_pdf,printed_page,pdf_page,source_table,notes
+energy_2024,electricity_required,所需净电能,Required net electricity,electricity,Morocco,2024,45698,million kWh,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",66-67,68-69,Energy production and consumption,Used in energy narrative.
+energy_2024,electricity_output,热电,Thermal,electricity_source,Morocco,2024,31961,million kWh,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",66-67,68-69,Energy production and consumption,Used in energy narrative.
+energy_2024,electricity_output,风电,Wind,electricity_source,Morocco,2024,9078,million kWh,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",66-67,68-69,Energy production and consumption,Used in energy narrative.
+energy_2024,electricity_output,贸易净额,Trade balance,electricity_source,Morocco,2024,2539,million kWh,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",66-67,68-69,Energy production and consumption,Used in DATA for portfolio bottom.
+energy_2024,electricity_output,太阳能,Solar,electricity_source,Morocco,2024,1645,million kWh,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",66-67,68-69,Energy production and consumption,Used in energy narrative.
+energy_2024,electricity_output,水电,Hydraulic,electricity_source,Morocco,2024,686,million kWh,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",66-67,68-69,Energy production and consumption,Used in DATA for portfolio bottom.
+energy_2024,electricity_output,其他,Other providers,electricity_source,Morocco,2024,150,million kWh,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",66-67,68-69,Energy production and consumption,Used in DATA for portfolio bottom.
+energy_2024,primary_consumption,石油产品,Petroleum,primary_energy,Morocco,2024,12400,ktoe,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",67,69,Primary energy consumption,Figure 8.
+energy_2024,primary_consumption,煤,Coal,primary_energy,Morocco,2024,7198,ktoe,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",67,69,Primary energy consumption,Figure 8.
+energy_2024,primary_consumption,风电,Wind,primary_energy,Morocco,2024,2431,ktoe,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",67,69,Primary energy consumption,Figure 8.
+energy_2024,primary_consumption,天然气,Gas,primary_energy,Morocco,2024,862,ktoe,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",67,69,Primary energy consumption,Figure 8.
+energy_2024,primary_consumption,进口电,Imported elec.,primary_energy,Morocco,2024,660,ktoe,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",67,69,Primary energy consumption,Figure 8.
+energy_2024,primary_consumption,太阳能,Solar,primary_energy,Morocco,2024,419,ktoe,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",67,69,Primary energy consumption,Figure 8.
+energy_2024,primary_consumption,水电,Hydro,primary_energy,Morocco,2024,119,ktoe,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",67,69,Primary energy consumption,Figure 8.
+energy_2024,petroleum_sales_total,石油产品销售总量,Petroleum product sales total,petroleum_products,Morocco,2024,12989,thousand tonnes,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",66-67,68-69,Petroleum product sales,Used in DATA for portfolio bottom.

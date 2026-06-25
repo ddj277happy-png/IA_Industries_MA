@@ -1,0 +1,17 @@
+dataset_id,indicator,indicator_cn,indicator_en,category,region_or_country,year,value,unit,source_pdf,printed_page,pdf_page,source_table,notes
+gdp_2024,chained_value,链式价增加值,Chained value,gdp_sector,Primary,2024,109369,million MAD chained 2014 prices,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Figure 4.
+gdp_2024,chained_value,链式价增加值,Chained value,gdp_sector,Secondary,2024,314360,million MAD chained 2014 prices,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Figure 4.
+gdp_2024,chained_value,链式价增加值,Chained value,gdp_sector,Tertiary,2024,729297,million MAD chained 2014 prices,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Figure 4.
+gdp_2024,chained_value,链式价增加值,Chained value,gdp_sector,Net taxes,2024,137917,million MAD chained 2014 prices,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Figure 4.
+gdp_growth_2024,growth_rate,实际增长率,Real growth rate,gdp_growth,GDP,2024,3.8,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Dashboard narrative.
+gdp_growth_2024,growth_rate,实际增长率,Real growth rate,gdp_growth,Primary,2024,-4.5,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Industry narrative.
+gdp_growth_2024,growth_rate,实际增长率,Real growth rate,gdp_growth,Secondary,2024,4.2,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Dashboard narrative.
+gdp_growth_2024,growth_rate,实际增长率,Real growth rate,gdp_growth,Manufacturing,2024,3.3,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Industry narrative.
+gdp_growth_2024,growth_rate,实际增长率,Real growth rate,gdp_growth,Construction,2024,5.0,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Industry narrative.
+gdp_growth_2024,growth_rate,实际增长率,Real growth rate,gdp_growth,Tertiary,2024,4.6,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Industry narrative.
+gdp_growth_2024,growth_rate,实际增长率,Real growth rate,gdp_growth,Hotels/restaurants,2024,9.6,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Industry narrative.
+gdp_growth_2024,growth_rate,实际增长率,Real growth rate,gdp_growth,Transport/storage,2024,7.4,percent,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",130,132,GDP by sector,Industry narrative.
+gfcf_2024,gfcf_value,固定资本形成总额,Gross fixed capital formation,gfcf_product,Building,2024,209620,million MAD,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",132,134,Gross fixed capital formation,Figure 4.
+gfcf_2024,gfcf_value,固定资本形成总额,Gross fixed capital formation,gfcf_product,Industry,2024,161003,million MAD,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",132,134,Gross fixed capital formation,Figure 4.
+gfcf_2024,gfcf_value,固定资本形成总额,Gross fixed capital formation,gfcf_product,Services,2024,44952,million MAD,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",132,134,Gross fixed capital formation,Figure 4.
+gfcf_2024,gfcf_value,固定资本形成总额,Gross fixed capital formation,gfcf_product,Agriculture,2024,6921,million MAD,"Le Maroc en chiffres, 2025 (version arabe & anglaise).pdf",132,134,Gross fixed capital formation,Figure 4.
