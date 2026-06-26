@@ -1,53 +1,50 @@
-# IA_Mada_MA
+# IA_Industries_MA
 
-Research workspace for a comparative political economy project on politically embedded capital in Morocco, Egypt, and Gulf states.
+Morocco industry, macroeconomic background, and foreign-investment market-entry research workspace.
 
-## Working Research Question
+This repository currently contains two mature report units:
 
-**How do different types of politically embedded capital reshape private sector space, competitive neutrality, and industrial upgrading opportunities?**
+- Morocco country overview and macroeconomic background.
+- Morocco foreign-investment market entry and operational risk assessment.
 
-The project compares three institutional forms:
+Other materials remain in the organization stage and are kept outside `reports/` unless they are part of a completed report unit.
 
-| Case | Capital Type | Representative Institution |
-|---|---|---|
-| Morocco | Royal-linked private investment group | Al Mada |
-| Egypt | Military/state-security economic system | Military-affiliated and state-owned enterprises |
-| Gulf states | State capital and sovereign development funds | Saudi PIF, Mubadala, ADQ, QIA |
-
-## Current Structure
+## Repository Structure
 
 - `reports/`: completed or near-complete report deliverables, organized one folder per report.
 - `data/`: report-specific cleaned datasets.
-- `research/`: report-specific source files and research notes.
-- `docs/`: working documents that are still in the organization stage.
+- `research/`: report-specific source files, legal materials, official statistics, maps, and research notes.
+- `docs/`: working documents still in the organization stage.
 - `scripts/`: reproducible document and chart generation scripts.
 - `tmp/`: local render checks and scratch outputs; not committed.
 - `tools/`: local tooling; not committed unless explicitly documented.
 
 ## Completed Report Units
 
-- `reports/morocco_country_macro_background/`: Morocco country overview and macroeconomic background report.
-- `reports/morocco_market_entry_operational_risk/`: Morocco foreign-investment market entry and operational risk assessment.
+### Morocco Country Macro Background
 
-Each completed report folder separates:
+Path: `reports/morocco_country_macro_background/`
 
-- `final/`: current deliverable.
+- `final/`: current report deliverable.
 - `versions/`: recent historical versions, capped at the latest four working versions.
-- `assets/`: charts, process maps, and other report figures.
+- `assets/figures/`: figures generated for the report.
+- Supporting data: `data/morocco_country_macro_background/le_maroc_en_chiffres_2025/`.
+- Supporting research: `research/morocco_country_macro_background/`.
 
-## Working Documents
+### Morocco Market Entry Operational Risk
 
-- `docs/comparative_research_plan.md`: initial research design, industry selection, metrics, and data strategy.
-- `docs/al_mada_descriptive_report.md`: descriptive report outline and data table for Al Mada's industrial portfolio.
+Path: `reports/morocco_market_entry_operational_risk/`
 
-## Project Logic
+- `final/`: current report deliverable.
+- `versions/`: recent historical versions, capped at the latest four working versions.
+- `assets/`: process maps and report figures.
+- Supporting research: `research/morocco_market_entry_operational_risk/`.
 
-The project starts with descriptive mapping rather than immediate causal modeling. The first step is to identify where each form of politically embedded capital operates, what data are available, and which sectors can support a later quantitative model.
+## Working Materials
 
-The main empirical unit will likely be:
+- `docs/comparative_research_plan.md`: earlier research planning material.
+- `docs/al_mada_descriptive_report.md`: earlier Al Mada descriptive report material; retained as working/background material, not as a completed report unit in this repository.
 
-```text
-country-sector-year
-```
+## Versioning Rule
 
-with supporting portfolio-level data at the company or project level.
+For each completed report, keep the current deliverable in `final/` and retain no more than the latest four working versions in `versions/`.
