@@ -1,0 +1,6 @@
+tmp/
+tools/libreoffice/
+docs/_render*/
+scripts/__pycache__/
+*.pyc
+~$*
