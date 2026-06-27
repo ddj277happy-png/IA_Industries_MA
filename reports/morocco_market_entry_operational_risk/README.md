@@ -6,10 +6,11 @@
 
 ## Recent Versions
 
-Historical versions are retained in `versions/`. The current archive contains the two preceding working versions available in this workspace.
+Historical versions are retained in `versions/`, capped at the latest three working versions (plus the current `final/` deliverable).
 
 - `versions/morocco_market_entry_legal_risk_outline_zh_fixed.docx`
 - `versions/morocco_market_entry_legal_risk_outline_zh_fixed_style_clean.docx`
+- `versions/摩洛哥外资市场进入与运营风险评估简报_prev.docx`: snapshot of the deliverable archived before the most recent manual edit.
 
 ## Supporting Materials
 
