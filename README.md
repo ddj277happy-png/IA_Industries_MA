@@ -9,6 +9,13 @@ This repository currently contains two mature report units:
 
 Other materials remain in the organization stage and are kept outside `reports/` unless they are part of a completed report unit.
 
+## Featured Work
+
+Representative deliverables from this workspace. Full report units, supporting data, and source materials live under `reports/`.
+
+- **Morocco Country Macro Background** — country overview and macroeconomic context compiled from *Le Maroc en chiffres 2025* and other official Moroccan sources. Covers demographic structure, labor market, prices, GDP and gross fixed capital formation, manufacturing, trade structure and partners, and energy. Report unit: [`reports/morocco_country_macro_background/`](reports/morocco_country_macro_background/).
+- **Morocco Foreign-Investment Market Entry & Operational Risk** — risk brief covering the entry process, foreign-exchange controls under the 2024 Exchange Reform framework, investment-charter incentives, labor law, and tax administration. Report unit: [`reports/morocco_market_entry_operational_risk/`](reports/morocco_market_entry_operational_risk/).
+
 ## Repository Structure
 
 - `reports/`: completed or near-complete report deliverables, organized one folder per report.
